@@ -81,13 +81,32 @@ a:hover {
   margin: 0 6px 10px;
 }
 .btn-primary {
-  background: var(--ink);
-  color: var(--paper);
-}
-.btn-primary:hover {
   background: var(--marmalade);
   color: var(--paper);
 }
+.btn-primary:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+.btn-store {
+  background: #fff;
+  border: 1px solid var(--rule);
+}
+.btn-store:hover {
+  background: var(--paper-deep);
+}
+.btn-store img {
+  display: block;
+  width: auto;
+}
+.btn-store .amazon-logo {
+  height: 23px;
+  margin-top: 6px;
+}
+.btn-store .bn-logo {
+  height: 12px;
+}
+
 /* ---------- section scaffolding ---------- */
 section {
   padding: 72px 0;
@@ -124,14 +143,25 @@ section h2 {
 }
 .feature-info h3 {
   font-size: 1.9rem;
+  margin-bottom: 4px;
 }
 .feature-info .by {
   color: var(--ink-soft);
   font-size: 1.05rem;
   margin: 6px 0 18px;
 }
-.feature-info .btn {
-  margin-left: 0;
+.buy-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+.buy-links .btn {
+  display: flex;
+  align-items: center;
+  height: 46px;
+  padding: 0 22px;
+  margin: 0;
 }
 .edition-note {
   font-size: 0.84rem;
@@ -145,7 +175,6 @@ section h2 {
   grid-template-columns: 1.4fr 1fr;
   gap: 48px;
   align-items: start;
-  margin-top: 8px;
 }
 .about-grid p + p {
   margin-top: 16px;
